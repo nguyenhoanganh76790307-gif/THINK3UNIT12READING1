@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The first thing you remember</title>
+<meta name="claude:search" content="Interactive English reading lesson on early childhood memories. Click any word to see IPA, part of speech and English and Vietnamese meanings; includes a vocabulary table and comprehension questions with feedback. Soft pastel design.">
+<style>
+:root{--bg:#f6f4fb;--card:#fff;--ink:#33324a;--mut:#75738f;--line:#e4e0f0;--peach:#ffe5d3;--mint:#d8f3e6;--sky:#dcd0fa;--lav:#e8e0fb;--soft:#f3effd;--sun:#fff3c4;--ok:#d4f1e0;--okt:#1d6b45;--bad:#ffe5d3;--badt:#8f3f1f;--half:#fff1e6;--halft:#8f5a1f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#201f2e;--card:#2b2a3d;--ink:#ecebf7;--mut:#a9a7c4;--line:#3d3b55;--peach:#5b4338;--mint:#2f5446;--sky:#5a4d8a;--lav:#483f70;--soft:#34324d;--sun:#5c5430;--ok:#2d5a45;--okt:#c8f2da;--bad:#5b4338;--badt:#ffd9c2;--half:#4d3a31;--halft:#ffe0c8}}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Georgia,'Times New Roman',serif}
+header{padding:22px 18px 6px;max-width:1100px;margin:auto}h1{margin:0;font-size:1.7rem}header p{margin:4px 0 0;color:var(--mut);font:14px system-ui,sans-serif}
+nav{max-width:1100px;margin:12px auto;padding:0 18px;display:flex;gap:8px;font-family:system-ui,sans-serif}
+nav button,.btn{border:0;border-radius:999px;padding:9px 18px;background:var(--card);color:var(--ink);font:600 14px system-ui,sans-serif;cursor:pointer;border:1px solid var(--line)}
+nav button.on,.btn.pri{background:var(--lav)}
+main{max-width:1100px;margin:auto;padding:0 18px 140px}
+.page{display:none}.page.on{display:block}
+.grid{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin-bottom:16px}
+.card h2{margin:0 0 8px;font-size:1.15rem;font-family:system-ui,sans-serif}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+@media(max-width:560px){.quotes{grid-template-columns:1fr}}
+.q{border-radius:14px;padding:10px 14px;font-size:.95rem;line-height:1.55}.q i{display:block;color:var(--mut);font-size:.85rem;margin-top:2px}
+.q{background:var(--soft)}
+.w{cursor:pointer;border-radius:4px}.w:hover{background:var(--lav)}.w.sel{background:var(--lav);outline:2px solid #b9a8f0}
+.pv{background:var(--peach);border-radius:6px;padding:0 3px;border-bottom:2px solid #f5b894}
+.pv sup{font:700 .65rem system-ui;color:var(--mut)}
+.kw{border-bottom:2px dotted #a58ee6;padding:0 1px}
+mark.ev{background:transparent;color:inherit;border-radius:6px;transition:background .3s}
+mark.ev.on{background:var(--sky);box-shadow:0 0 0 3px var(--sky)}
+.legend{font:13px system-ui,sans-serif;color:var(--mut);margin-bottom:10px;display:flex;gap:10px;flex-wrap:wrap}
+.legend span{padding:2px 8px;border-radius:8px}
+p.t{margin:0 0 14px}
+.qn{padding:12px 0;border-top:1px solid var(--line)}.qn:first-of-type{border:0}
+.qt{cursor:pointer;font:600 15px/1.45 system-ui,sans-serif;display:block;background:none;border:0;text-align:left;color:var(--ink);padding:0}
+.qt:hover{text-decoration:underline dotted}.qt small{color:var(--mut);font-weight:400}
+.row{display:flex;gap:8px;margin-top:8px}
+input[type=text]{flex:1;min-width:0;border:1px solid var(--line);border-radius:12px;padding:9px 12px;background:var(--bg);color:var(--ink);font:15px system-ui,sans-serif}
+.fb{display:none;margin-top:8px;border-radius:12px;padding:9px 12px;font:14px/1.5 system-ui,sans-serif}
+.fb.ok{display:block;background:var(--ok);color:var(--okt)}.fb.bad{display:block;background:var(--bad);color:var(--badt)}.fb.half{display:block;background:var(--half);color:var(--halft)}
+table{width:100%;border-collapse:collapse;font:15px/1.45 system-ui,sans-serif}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--lav);position:sticky;top:0}
+.tbl{overflow-x:auto;max-width:100%}
+.tag{font-size:12px;padding:2px 8px;border-radius:8px;white-space:nowrap}
+#pop{position:fixed;left:0;right:0;bottom:0;padding:12px 14px calc(12px + env(safe-area-inset-bottom,0px));display:none;z-index:20}
+#pop .in{max-width:640px;margin:auto;background:var(--card);border:2px solid var(--lav);border-radius:20px;padding:14px 18px;box-shadow:0 8px 30px rgba(80,70,130,.2);font-family:system-ui,sans-serif;font-size:15px;line-height:1.5;position:relative}
+#pop h3{margin:0;font-size:1.3rem;font-family:Georgia,serif}#pop .ipa{color:var(--mut);margin-left:8px;font-weight:400}
+#pop .pos{display:inline-block;background:var(--lav);border-radius:8px;padding:0 8px;font-size:13px;margin:4px 0}
+#pop .vi{background:var(--soft);border-radius:10px;padding:4px 10px;margin-top:6px}
+#pop .x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:22px;color:var(--mut);cursor:pointer}
+</style></head><body>
+<header><h1>The first thing you remember</h1><p>Click any word for IPA, part of speech and meanings (EN + VI). Click a question to find its answer in the text.</p></header>
+<nav><button class="on" data-p="read">Reading &amp; Questions</button><button data-p="vocab">Word table</button></nav>
+<main>
+<section class="page on" id="read"><div class="grid">
+<div>
+<div class="legend"><span style="background:var(--peach)">Phrasal verbs (1–8)</span><span style="border-bottom:2px dotted #a58ee6">Key words</span><span style="background:var(--sky)">Answer in text</span></div>
+<div class="quotes">
+<div class="q"><mark class="ev" data-q="2">‘I was maybe four. We were driving to our grandma’s and our car <span class="pv" data-k="break down"><sup>2</sup>broke down</span>. We couldn’t get out of the car and I cried.</mark> A mechanic came to <span class="pv" data-k="sort out"><sup>3</sup>sort it out</span>.’<i>Alice, 12</i></div>
+<div class="q"><mark class="ev" data-q="1">‘I remember I was eating an ice cream when a dog came and took it out of my hand. I cried.</mark> I was two, I think.’<i>Tom, 10</i></div>
+<div class="q">‘My first memory is my second birthday. There was a cake with two candles. I couldn’t <span class="pv" data-k="blow out"><sup>1</sup>blow</span> the candles <span class="pv" data-k="blow out">out</span>, so my dad did it for me.’<i>Mike, 15</i></div>
+<div class="q">‘I remember, when I was about three, my mother looking at me in my buggy and smiling at me.’<i>Jan, 13</i></div>
+</div>
+<div class="card">
+<p class="t">Most adults remember little about things that happened in their very early childhood. As a result, some people think that we aren’t really able to form memories before our fourth or fifth birthdays. <mark class="ev" data-q="3">But scientists <span class="pv" data-k="carry out"><sup>4</sup>carrying out</span> research into early memories have suggested that this is <span class="kw">untrue</span>. They claim that we do form memories at a very young age.</mark> However, what we remember about our very early lives seems to change as we get older.</p>
+<p class="t">Researchers in Newfoundland, Canada, worked with 140 children aged between four and 13. <mark class="ev" data-q="4">First, they asked their <span class="kw">participants</span> to describe their <span class="kw">earliest</span> memory. Then they asked them <span class="kw">roughly</span> how old they’d been when the event <span class="kw">occurred</span>.</mark> Next, they asked the children’s parents to <span class="kw">confirm</span> that the event actually happened. All the answers were written down. <mark class="ev" data-q="5">The researchers waited for two years before they went back to the children</mark> and asked them again, ‘What’s your earliest memory?’</p>
+<p class="t"><mark class="ev" data-q="6">Nearly all the children who were aged between four and seven in the first interview said something very different in the second interview. And when the researchers reminded them of what they’d said the first time, many of the children said: ‘No, that never happened to me.’</mark> On the other hand, <mark class="ev" data-q="7">many of the children who were between ten and 13 at the first interview described exactly the same memory in the second interview.</mark> This seems to suggest that our memories change in the early years, but that at around the age of ten, they <span class="kw">crystallise</span> – the things that we remember get <span class="kw">fixed</span>.</p>
+<p class="t" style="margin:0"><mark class="ev" data-q="8">The researchers are now <span class="pv" data-k="look into"><sup>5</sup>looking into</span> the question of why children remember certain events and not others.</mark> We sometimes think that most first or early memories are about very <span class="kw">stressful</span> things that happened to us as children, because bad things <span class="pv" data-k="stand out"><sup>6</sup>stand out</span> in our minds. But in this study, stressful events were only a small <span class="kw">percentage</span> of what the children said they remembered. More often, children’s early memories were happy ones. The researchers are trying to <span class="pv" data-k="work out"><sup>7</sup>work out</span> why this is the case. We can surely <span class="pv" data-k="look forward to"><sup>8</sup>look forward to</span> more <span class="kw">fascinating</span> <span class="kw">discoveries</span> about memories in the <span class="kw">near future</span>.</p>
+</div></div>
+<div class="card"><h2>Read the article again. Answer the questions.</h2>
+<div style="font:13px system-ui;color:var(--mut)">Type a full sentence or just key words, then press Check. Tap a question to highlight its answer in the text.</div>
+<div id="qs"></div></div>
+</div></section>
+
+<section class="page" id="vocab"><div class="card"><h2>Words &amp; phrases</h2>
+<div style="margin-bottom:10px"><button class="btn pri" id="tg">Show all words in the glossary</button></div>
+<div class="tbl"><table><thead><tr><th>Word / phrase</th><th>IPA</th><th>POS</th><th>English meaning</th><th>Tiếng Việt</th></tr></thead><tbody id="tb"></tbody></table></div></div></section>
+</main>
+<div id="pop"><div class="in"><button class="x" aria-label="Close">×</button><div id="pc"></div></div></div>
+<script>
+const RAW=`adult|/ˈædʌlt/|n.|a fully grown person|người lớn
+remember|/rɪˈmembə(r)/|v.|to keep something in your mind|nhớ
+happen|/ˈhæpən/|v.|to take place|xảy ra
+early|/ˈɜːli/|adj.|near the beginning|sớm, ban đầu
+childhood|/ˈtʃaɪldhʊd/|n.|the time when you are a child|thời thơ ấu
+result|/rɪˈzʌlt/|n.|something that happens because of something else|kết quả
+people|/ˈpiːpl/|n.|persons|mọi người
+think|/θɪŋk/|v.|to believe or have an opinion|nghĩ
+able|/ˈeɪbl/|adj.|having the ability to do something|có thể, có khả năng
+form|/fɔːm/|v.|to create or develop|hình thành
+memory|/ˈmeməri/|n.|something you remember from the past|ký ức
+birthday|/ˈbɜːθdeɪ/|n.|the yearly day of your birth|sinh nhật
+fourth|/fɔːθ/|adj.|number 4 in order|thứ tư
+fifth|/fɪfθ/|adj.|number 5 in order|thứ năm
+scientist|/ˈsaɪəntɪst/|n.|a person who studies science|nhà khoa học
+carry out|/ˈkæri aʊt/|phr. v.|to do or perform (a task, research)|tiến hành, thực hiện
+research|/rɪˈsɜːtʃ/|n.|careful study to find facts|nghiên cứu
+suggest|/səˈdʒest/|v.|to show that something may be true|gợi ý, cho thấy
+untrue|/ʌnˈtruː/|adj.|not true|không đúng sự thật
+claim|/kleɪm/|v.|to say that something is true|cho rằng, khẳng định
+young|/jʌŋ/|adj.|not old|trẻ, nhỏ tuổi
+age|/eɪdʒ/|n.|how old someone is|tuổi
+however|/haʊˈevə(r)/|adv.|but; in contrast|tuy nhiên
+seem|/siːm/|v.|to appear to be|dường như
+change|/tʃeɪndʒ/|v.|to become different|thay đổi
+older|/ˈəʊldə(r)/|adj.|more old|lớn tuổi hơn
+researcher|/rɪˈsɜːtʃə(r)/|n.|a person who does research|nhà nghiên cứu
+work|/wɜːk/|v.|to do an activity or job|làm việc
+children|/ˈtʃɪldrən/|n.|more than one child|trẻ em
+child|/tʃaɪld/|n.|a young person|đứa trẻ
+aged|/eɪdʒd/|adj.|having a particular age|ở độ tuổi
+between|/bɪˈtwiːn/|prep.|in the range of two things|giữa, trong khoảng
+ask|/ɑːsk/|v.|to put a question to someone|hỏi
+participant|/pɑːˈtɪsɪpənt/|n.|a person who takes part in something|người tham gia
+describe|/dɪˈskraɪb/|v.|to say what something is like|mô tả
+earliest|/ˈɜːliɪst/|adj.|first; before all others|sớm nhất
+roughly|/ˈrʌfli/|adv.|approximately|khoảng, xấp xỉ
+old|/əʊld/|adj.|having lived for a long time|già, cũ; tuổi
+event|/ɪˈvent/|n.|something that happens|sự kiện
+occur|/əˈkɜː(r)/|v.|to happen|xảy ra
+parent|/ˈpeərənt/|n.|a mother or father|cha mẹ
+confirm|/kənˈfɜːm/|v.|to say or show that something is true|xác nhận
+actually|/ˈæktʃuəli/|adv.|in fact; really|thực sự
+answer|/ˈɑːnsə(r)/|n.|a reply to a question|câu trả lời
+written|/ˈrɪtn/|v.|past participle of write|được viết
+wait|/weɪt/|v.|to stay until something happens|chờ đợi
+year|/jɪə(r)/|n.|a period of 12 months|năm
+interview|/ˈɪntəvjuː/|n.|a formal conversation with questions|cuộc phỏng vấn
+remind|/rɪˈmaɪnd/|v.|to help someone remember|nhắc nhở
+never|/ˈnevə(r)/|adv.|not at any time|không bao giờ
+exactly|/ɪɡˈzæktli/|adv.|precisely|chính xác
+same|/seɪm/|adj.|not different|giống nhau
+crystallise|/ˈkrɪstəlaɪz/|v.|to become clear and fixed|định hình rõ ràng
+fixed|/fɪkst/|adj.|not changing|cố định
+look into|/lʊk ˈɪntuː/|phr. v.|to investigate|điều tra, xem xét
+question|/ˈkwestʃən/|n.|a sentence that asks for information|câu hỏi
+certain|/ˈsɜːtn/|adj.|particular|nhất định
+stressful|/ˈstresfl/|adj.|causing worry or tension|căng thẳng
+stand out|/stænd aʊt/|phr. v.|to be easy to notice|nổi bật
+mind|/maɪnd/|n.|your thoughts and memory|tâm trí
+study|/ˈstʌdi/|n.|research on a subject|nghiên cứu
+percentage|/pəˈsentɪdʒ/|n.|an amount out of 100|tỷ lệ phần trăm
+happy|/ˈhæpi/|adj.|feeling pleasure|vui vẻ
+work out|/wɜːk aʊt/|phr. v.|to find an answer or understand|tìm ra, hiểu ra
+look forward to|/lʊk ˈfɔːwəd tuː/|phr. v.|to wait with pleasure for something|mong đợi
+fascinating|/ˈfæsɪneɪtɪŋ/|adj.|very interesting|hấp dẫn, thú vị
+discovery|/dɪˈskʌvəri/|n.|something found for the first time|khám phá
+near future|/nɪə ˈfjuːtʃə(r)/|n.|the time soon after now|tương lai gần
+future|/ˈfjuːtʃə(r)/|n.|the time after now|tương lai
+near|/nɪə(r)/|adj.|close in time or place|gần
+surely|/ˈʃʊəli/|adv.|without doubt|chắc chắn
+nearly|/ˈnɪəli/|adv.|almost|gần như
+mother|/ˈmʌðə(r)/|n.|a female parent|mẹ
+buggy|/ˈbʌɡi/|n.|a small chair on wheels for a baby|xe đẩy em bé
+smile|/smaɪl/|v.|to look happy with your mouth|mỉm cười
+cake|/keɪk/|n.|a sweet baked food|bánh ngọt
+candle|/ˈkændl/|n.|a wax stick with a flame|cây nến
+blow out|/bləʊ aʊt/|phr. v.|to stop a flame by blowing|thổi tắt
+dad|/dæd/|n.|father (informal)|bố, ba
+ice cream|/ˌaɪs ˈkriːm/|n.|a frozen sweet food|kem
+dog|/dɒɡ/|n.|a common pet animal|con chó
+took|/tʊk/|v.|past of take: to get hold of|lấy, giật (quá khứ)
+eat|/iːt/|v.|to put food in your mouth and swallow|ăn
+cry|/kraɪ/|v.|to produce tears|khóc
+drive|/draɪv/|v.|to control a car|lái xe
+grandma|/ˈɡrænmɑː/|n.|grandmother|bà
+break down|/breɪk daʊn/|phr. v.|(of a vehicle) to stop working|hỏng (xe)
+broke|/brəʊk/|v.|past of break|vỡ, hỏng (quá khứ)
+car|/kɑː(r)/|n.|a road vehicle|ô tô
+mechanic|/məˈkænɪk/|n.|a person who repairs vehicles|thợ sửa xe
+sort out|/sɔːt aʊt/|phr. v.|to solve a problem|giải quyết
+second|/ˈsekənd/|adj.|after the first|thứ hai
+first|/fɜːst/|adj.|before all others|đầu tiên
+next|/nekst/|adv.|after that|tiếp theo
+hand|/hænd/|n.|the body part at the end of the arm|bàn tay`;
+const D={};RAW.split('\n').forEach(l=>{const a=l.split('|');D[a[0]]=a.slice(1)});
+const PV=['carry out','blow out','look into','break down','sort out','stand out','work out','look forward to'];
+const KW=['untrue','participant','earliest','roughly','occur','confirm','crystallise','fixed','stressful','percentage','fascinating','discovery','near future'];
+const $=s=>document.querySelector(s),pop=$('#pop'),pc=$('#pc');
+function show(k,shown){const e=D[k];let h;
+ if(!e)h=`<h3>${shown}</h3><div style="color:var(--mut)">No entry for this word in the glossary (it may be a very common function word). Try a nearby content word.</div>`;
+ else h=`<h3>${k}<span class="ipa">${e[0]}</span></h3><span class="pos">${e[1]}</span><div>🇬🇧 ${e[2]}</div><div class="vi">🇻🇳 ${e[3]}</div>`;
+ pc.innerHTML=h;pop.style.display='block'}
+function find(w){w=w.toLowerCase().replace(/[’]/g,"'").replace(/'s$/,'');const c=[w,w.replace(/s$/,''),w.replace(/es$/,''),w.replace(/ies$/,'y'),w.replace(/ied$/,'y'),w.replace(/ed$/,''),w.replace(/d$/,''),w.replace(/(.)\1ed$/,'$1'),w.replace(/ing$/,''),w.replace(/ing$/,'e'),w.replace(/ly$/,'')];return c.find(x=>D[x])}
+// wrap every word in clickable spans
+document.querySelectorAll('#read .t,#read .q').forEach(root=>{const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),ns=[];while(tw.nextNode())ns.push(tw.currentNode);
+ ns.forEach(n=>{if(!n.nodeValue.trim())return;const f=document.createDocumentFragment();n.nodeValue.split(/([A-Za-z’']+)/).forEach(p=>{if(/^[A-Za-z’']+$/.test(p)){const s=document.createElement('span');s.className='w';s.textContent=p;f.appendChild(s)}else f.appendChild(document.createTextNode(p))});n.replaceWith(f)})});
+let last;document.querySelector('#read').addEventListener('click',e=>{const w=e.target.closest('.w');if(!w)return;last&&last.classList.remove('sel');last=w;w.classList.add('sel');
+ const p=w.closest('.pv');if(p){show(p.dataset.k,p.textContent);return}
+ const k=find(w.textContent);const kw=w.closest('.kw');if(kw&&D[kw.textContent.toLowerCase()]){show(kw.textContent.toLowerCase());return}
+ show(k||w.textContent,w.textContent)});
+$('#pop .x').onclick=()=>{pop.style.display='none';last&&last.classList.remove('sel')};
+// tabs
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button,.page').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('#'+b.dataset.p).classList.add('on');pop.style.display='none';scrollTo(0,0)});
+// table
+let all=false;function table(){const ks=all?Object.keys(D):[...PV,...KW];$('#tb').innerHTML=ks.map(k=>{const e=D[k],t=PV.includes(k)?['phrasal verb','var(--peach)']:KW.includes(k)?['key word','var(--lav)']:null;return `<tr><td><b>${k}</b> ${t?`<span class="tag" style="background:${t[1]}">${t[0]}</span>`:''}</td><td>${e[0]}</td><td>${e[1]}</td><td>${e[2]}</td><td>${e[3]}</td></tr>`}).join('')}
+$('#tg').onclick=()=>{all=!all;$('#tg').textContent=all?'Show only highlighted words & phrases':'Show all words in the glossary';table()};table();
+// exercises
+const Q=[
+['Why did Tom cry?',[['dog'],['ice cream','icecream','took','snatched','stole','ate','hand']],'A dog took his ice cream out of his hand.','Tom says: “a dog came and took it out of my hand. I cried.” You need both the dog and the ice cream.'],
+['Why did Alice cry?',[['broke down','breakdown','broken','car','engine','couldn’t get out','couldn\'t get out','could not get out','stuck','trapped','get out']],'Because their car broke down and they couldn’t get out of it.','Alice says the car broke down and “we couldn’t get out of the car and I cried.”'],
+['According to this research, is it true that children don’t form many memories before their fourth or fifth birthdays?',[['no','not','untrue','false','isn’t','isn\'t','don’t','don\'t','do form','can form']],'No, it isn’t true. Children do form memories at a very young age.','Scientists “have suggested that this is untrue. They claim that we do form memories at a very young age.”',/^\s*(yes|true)/i],
+['What two things did the researchers ask the children in the first interview?',[['earliest','first memory','describe','memory'],['how old','age','old','when']],'They asked them to describe their earliest memory, and roughly how old they were when it happened.','Two questions: (1) describe your earliest memory; (2) roughly how old were you when the event occurred.'],
+['How much time passed between the first and second interviews?',[['2','two'],['year']],'Two years.','The text says the researchers “waited for two years before they went back to the children.”'],
+['What was different in the second interview with the children aged four to seven?',[['different','never happened','didn’t happen','didn\'t happen','changed','not the same','another','new','denied']],'Nearly all of them said something very different from the first time; many said the event never happened to them.','Nearly all four- to seven-year-olds “said something very different”, and many denied the first memory (“that never happened to me”).'],
+['How did the children aged ten to 13 reply to the question in the second interview?',[['same','exactly','identical','didn’t change','didn\'t change','did not change','unchanged','repeat']],'Many described exactly the same memory as in the first interview.','Many of the ten- to 13-year-olds “described exactly the same memory in the second interview”, so their memories had become fixed.'],
+['What question about childhood memories are the researchers trying to answer now?',[['why'],['certain','some','remember','events','others','not']],'Why children remember certain events and not others.','They are “looking into the question of why children remember certain events and not others.”']];
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="qn"><button class="qt" data-i="${i}">${i+1}  ${q[0]} <small>🔍 show in text</small></button><div class="row"><input type="text" id="a${i}" placeholder="Your answer…" autocomplete="off"><button class="btn pri" data-c="${i}">Check</button></div><div class="fb" id="f${i}"></div></div>`).join('');
+$('#qs').addEventListener('click',e=>{const t=e.target.closest('.qt');if(t){const i=+t.dataset.i+1;document.querySelectorAll('mark.ev').forEach(m=>m.classList.toggle('on',m.dataset.q==i));const m=document.querySelector(`mark[data-q="${i}"]`);m&&m.scrollIntoView({behavior:'smooth',block:'center'})}
+ const c=e.target.closest('[data-c]');if(c)check(+c.dataset.c)});
+$('#qs').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id)check(+e.target.id.slice(1))});
+function check(i){const q=Q[i],a=$('#a'+i).value.toLowerCase().replace(/’/g,"'").trim(),f=$('#f'+i);
+ if(!a){f.className='fb bad';f.innerHTML='Please type an answer first.';return}
+ const hit=q[1].filter(g=>g.some(k=>a.includes(k.toLowerCase().replace(/’/g,"'")))).length,n=q[1].length,bad=q[4]&&q[4].test(a);
+ const ex=`<br><b>Model answer:</b> ${q[2]}<br><i>${q[3]}</i>`;
+ if(!bad&&hit==n){f.className='fb ok';f.innerHTML='✅ Correct!'+ex}
+ else if(!bad&&hit>0&&n>1){f.className='fb half';f.innerHTML='🟡 Almost — one part is missing.'+ex}
+ else{f.className='fb bad';f.innerHTML='❌ Not quite.'+ex}}
+</script></body></html>
